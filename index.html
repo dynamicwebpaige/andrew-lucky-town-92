@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bruce Springsteen · Pittsburgh 12/16/1992</title>
+  <meta name="description" content="Complete 28-track audience DAT recording from Bruce Springsteen's December 16, 1992 Civic Arena concert in Pittsburgh, PA, curated for Andrew's birthday.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script type="module" src="js/app.js?v=3"></script>
+</head>
+<body>
+  <div id="stage-loader" class="stage-loader" aria-hidden="true">
+    <span class="stage-loader-label">Pittsburgh 1992</span>
+  </div>
+
+  <header id="corner-header" class="corner-header" aria-label="Site navigation">
+    <button type="button" id="corner-wordmark" class="corner-wordmark">Pittsburgh 1992</button>
+    <nav class="corner-nav" aria-label="Primary">
+      <button type="button" id="btn-corner-listen" class="corner-link">Listen</button>
+      <button type="button" id="btn-corner-notes" class="corner-link" aria-haspopup="dialog" aria-controls="liner-modal">Liner notes</button>
+    </nav>
+  </header>
+
+  <section class="cinema-track" aria-label="Concert story">
+    <div id="parallax-stage" class="parallax-stage">
+      <div id="scene-1" class="scene scene-1">
+        <div class="scene-layers">
+          <img
+            id="s1-scene"
+            class="scene-layer z-scene"
+            src="assets/layers/s1-scene.webp"
+            alt="Pittsburgh Civic Arena dome interior lit by amber stage spotlights"
+            fetchpriority="high"
+          >
+          <img
+            id="s1-mid"
+            class="scene-layer z-mid"
+            src="assets/layers/s1-mid.webp"
+            alt="Bruce Springsteen playing his Telecaster on stage"
+            fetchpriority="high"
+          >
+          <img
+            id="s1-near"
+            class="scene-layer z-near"
+            src="assets/layers/s1-near.webp"
+            alt=""
+            aria-hidden="true"
+            fetchpriority="high"
+          >
+        </div>
+        <div class="cover-vignette" aria-hidden="true"></div>
+        <h1 id="cover-title" class="cover-title z-title">SPRINGSTEEN</h1>
+        <div id="scene-copy-cover" class="scene-copy scene-copy-cover">
+          <p id="s1-meta" class="cover-meta">Civic Arena, Pittsburgh · December 16, 1992</p>
+          <p id="s1-dedication" class="cover-dedication">For Andrew's birthday</p>
+          <button type="button" id="btn-play-show" class="stage-cta cover-cta">
+            <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+              <polygon points="3,2 14,8 3,14" fill="currentColor"/>
+            </svg>
+            <span>Play the show</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="scene-2" class="scene scene-2">
+        <div class="scene-layers">
+          <img
+            id="s2-scene"
+            class="scene-layer z-scene"
+            src="assets/layers/s2-scene.webp"
+            alt="Civic Arena stainless-steel dome in a December snowstorm"
+          >
+          <img
+            id="s2-mid"
+            class="scene-layer z-mid"
+            src="assets/layers/s2-mid.webp"
+            alt=""
+            aria-hidden="true"
+          >
+          <img
+            id="s2-near"
+            class="scene-layer z-near"
+            src="assets/layers/s2-near.webp"
+            alt=""
+            aria-hidden="true"
+          >
+        </div>
+        <div id="scene-copy-s2" class="scene-copy scene-copy-s2">
+          <h2 id="s2-headline" class="scene-headline">FIVE DAYS LATE, RIGHT ON TIME</h2>
+          <p id="s2-body" class="scene-body">A heavy December blizzard forced Springsteen to postpone his Pittsburgh date from December 11 to December 16, 1992. Fifteen thousand people packed the Civic Arena the same night Andrew arrived.</p>
+        </div>
+      </div>
+
+      <div id="wipe-1" class="wipe-stage wipe-1" aria-hidden="true">
+        <img
+          id="w1-truss"
+          class="wipe-layer wipe-layer-v"
+          src="assets/layers/w1-truss.webp"
+          alt=""
+        >
+      </div>
+
+      <div id="scene-3" class="scene scene-3">
+        <div class="scene-layers">
+          <img
+            id="s3-scene"
+            class="scene-layer z-scene"
+            src="assets/layers/s3-scene.webp"
+            alt="Stage floor amplifiers, road cases, and coiled XLR cables at Civic Arena"
+          >
+          <img
+            id="s3-mid"
+            class="scene-layer z-mid"
+            src="assets/layers/s3-mid.webp"
+            alt=""
+            aria-hidden="true"
+          >
+          <img
+            id="s3-near"
+            class="scene-layer z-near"
+            src="assets/layers/s3-near.webp"
+            alt=""
+            aria-hidden="true"
+          >
+        </div>
+        <div id="scene-copy-s3" class="scene-copy scene-copy-s3">
+          <h2 id="s3-headline" class="scene-headline">TWENTY-EIGHT SONGS ON DAT TAPE</h2>
+          <p id="s3-body" class="scene-body">Two hours and fifty-eight minutes from the Civic Arena floor, opening solo acoustic with Red Headed Woman and closing past midnight with Joe Grushecky on Santa Claus Is Comin' to Town.</p>
+          <button type="button" id="btn-start-track-one" class="stage-cta s3-cta">
+            <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true">
+              <polygon points="3,2 14,8 3,14" fill="currentColor"/>
+            </svg>
+            <span>Start from track one</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="wipe-2" class="wipe-stage wipe-2" aria-hidden="true">
+        <img
+          id="w2-beam"
+          class="wipe-layer wipe-layer-h"
+          src="assets/layers/w2-beam.webp"
+          alt=""
+        >
+      </div>
+    </div>
+  </section>
+
+  <main id="concert-stage" class="listening-room">
+    <div class="listening-spread">
+      <div class="mobile-tabs" role="tablist" aria-label="Concert view">
+        <button
+          type="button"
+          role="tab"
+          id="tab-setlist"
+          class="mobile-tab is-active"
+          aria-selected="true"
+          aria-controls="setlist-pane"
+        >Setlist</button>
+        <button
+          type="button"
+          role="tab"
+          id="tab-lyrics"
+          class="mobile-tab"
+          aria-selected="false"
+          aria-controls="lyrics-pane"
+        >Lyrics</button>
+      </div>
+
+      <section id="setlist-pane" class="setlist-pane" aria-label="Concert setlist">
+        <div id="setlist-groups" class="setlist-groups"></div>
+
+        <footer class="setlist-colophon">
+          <p class="colophon-line">
+            <span id="colophon-runtime">2h 58m</span>, 28 tracks, 15,710 attendance (sold out)
+          </p>
+          <p class="colophon-line">
+            Audience DAT master (Ivan), transferred to 16-bit/44.1kHz FLAC under <code>bs1992-12-16.aud.ivan.flac16</code>.
+          </p>
+          <p class="colophon-links">
+            <a id="colophon-archive-link" href="https://archive.org/details/bs1992-12-16.aud.ivan.flac16" target="_blank" rel="noopener noreferrer">Download full FLACs on Archive.org</a>
+          </p>
+        </footer>
+      </section>
+
+      <section id="lyrics-pane" class="lyrics-pane" aria-label="Lyrics and stage notes">
+        <div class="lyrics-header">
+          <div class="lyrics-heading-block">
+            <h2 id="lyrics-title" class="lyrics-title">Red Headed Woman</h2>
+            <p id="lyrics-album" class="lyrics-album">In Concert / MTV Plugged (1992)</p>
+          </div>
+
+          <div class="lyrics-actions">
+            <button type="button" id="btn-font-down" class="baseline-btn" aria-label="Decrease lyrics font size">A-</button>
+            <button type="button" id="btn-font-up" class="baseline-btn" aria-label="Increase lyrics font size">A+</button>
+            <button type="button" id="btn-copy-link" class="baseline-btn">Link</button>
+          </div>
+        </div>
+
+        <div id="lyrics-scroll" class="lyrics-scroll">
+          <aside id="stage-note" class="stage-note" hidden>
+            <p id="stage-note-text" class="stage-note-text"></p>
+          </aside>
+
+          <div id="lyrics-body" class="lyrics-body" aria-live="polite"></div>
+        </div>
+
+        <p class="lyrics-attribution">
+          Reference lyrics via LRCLIB. On the 1992 Civic Arena DAT tape, expect spoken intros, ad-libs, and Pittsburgh crowd singalongs.
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <section id="transport-deck" class="transport-deck" aria-label="Audio transport">
+    <div class="seek-wrap">
+      <div class="seek-track-bg" aria-hidden="true">
+        <div id="seek-buffered" class="seek-buffered"></div>
+        <div id="seek-played" class="seek-played"></div>
+      </div>
+      <input
+        id="seek-bar"
+        class="seek-bar"
+        type="range"
+        min="0"
+        max="1000"
+        value="0"
+        step="1"
+        aria-label="Seek audio position"
+      >
+    </div>
+
+    <div class="transport-inner">
+      <div class="deck-left">
+        <div class="deck-buttons">
+          <button type="button" id="btn-prev" class="deck-icon-btn" aria-label="Previous track" title="Previous track (k)">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <rect x="3" y="4" width="2" height="12" fill="currentColor"/>
+              <polygon points="16,4 7,10 16,16" fill="currentColor"/>
+            </svg>
+          </button>
+          <button type="button" id="btn-play" class="deck-icon-btn deck-btn-play" aria-label="Play" title="Play or pause (Space)">
+            <svg class="icon-play" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <polygon points="5,3 17,10 5,17" fill="currentColor"/>
+            </svg>
+            <svg class="icon-pause" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
+              <rect x="4" y="3" width="4" height="14" fill="currentColor"/>
+              <rect x="12" y="3" width="4" height="14" fill="currentColor"/>
+            </svg>
+          </button>
+          <button type="button" id="btn-next" class="deck-icon-btn" aria-label="Next track" title="Next track (j)">
+            <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <polygon points="4,4 13,10 4,16" fill="currentColor"/>
+              <rect x="15" y="4" width="2" height="12" fill="currentColor"/>
+            </svg>
+          </button>
+          <button type="button" id="btn-retry-audio" class="text-toggle-btn deck-btn-retry" hidden>Retry</button>
+        </div>
+
+        <div class="deck-track-info">
+          <div id="deck-track-title" class="deck-track-title">Red Headed Woman</div>
+          <div id="deck-status" class="deck-status" aria-live="polite">Up next: Better Days</div>
+        </div>
+      </div>
+
+      <div class="deck-right">
+        <div class="deck-timecodes">
+          <span id="time-current" class="timecode">00:00</span>
+          <span class="timecode-sep" aria-hidden="true">/</span>
+          <span id="time-duration" class="timecode">02:21</span>
+        </div>
+
+        <div class="quality-switch" role="group" aria-label="Audio format">
+          <button type="button" class="text-toggle-btn quality-btn is-active" data-quality="mp3" aria-pressed="true">MP3</button>
+          <span class="toggle-sep" aria-hidden="true">/</span>
+          <button type="button" class="text-toggle-btn quality-btn" data-quality="flac" aria-pressed="false">FLAC</button>
+        </div>
+
+        <div class="volume-control">
+          <button type="button" id="btn-mute" class="deck-icon-btn deck-btn-mute" aria-pressed="false" aria-label="Mute" title="Toggle mute (m)">
+            <svg class="icon-vol" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <polygon points="3,7 7,7 12,3 12,17 7,13 3,13" fill="currentColor"/>
+              <path d="M14.5 6.8a5 5 0 0 1 0 6.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <svg class="icon-muted" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <polygon points="3,7 7,7 12,3 12,17 7,13 3,13" fill="currentColor"/>
+              <line x1="14.5" y1="7" x2="18.5" y2="13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              <line x1="18.5" y1="7" x2="14.5" y2="13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <input
+            id="volume-bar"
+            class="volume-bar"
+            type="range"
+            min="0"
+            max="1"
+            step="0.02"
+            value="1"
+            aria-label="Volume"
+          >
+        </div>
+
+        <button type="button" id="btn-autonext" class="text-toggle-btn is-active" aria-pressed="true" title="Toggle continuous playback">Continuous</button>
+      </div>
+    </div>
+  </section>
+
+  <dialog id="liner-modal" class="liner-modal" aria-labelledby="liner-modal-title">
+    <div class="modal-sheet">
+      <div class="modal-header">
+        <h2 id="liner-modal-title" class="modal-title">For Andrew, December 16, 1992</h2>
+        <button type="button" id="btn-close-modal" class="baseline-btn modal-close" aria-label="Close liner notes">Close</button>
+      </div>
+
+      <div class="modal-body">
+        <section class="modal-section">
+          <p class="modal-note">
+            Andrew was born on December 16, 1992, the same night Bruce Springsteen finally made it to Pittsburgh's Civic Arena. Originally scheduled for December 11, the date moved five days later when a nor'easter stranded Springsteen in New Jersey.
+          </p>
+          <p class="modal-note">
+            That rescheduled Wednesday night ran two hours and fifty-eight minutes before a sold-out crowd of 15,710, with tour-final performances of <em>Red Headed Woman</em> and <em>Growin' Up</em> and hometown guest Joe Grushecky joining for <em>Glory Days</em> and <em>Santa Claus Is Comin' to Town</em>.
+          </p>
+        </section>
+
+        <section class="modal-section">
+          <h3 class="modal-subheading">Show details</h3>
+          <dl id="modal-meta-grid" class="modal-meta-grid"></dl>
+        </section>
+
+        <section class="modal-section">
+          <h3 class="modal-subheading">The 1992-93 World Tour Band</h3>
+          <ul id="modal-band-list" class="modal-band-list"></ul>
+          <p id="modal-guest-note" class="modal-guest-note"></p>
+        </section>
+
+        <section class="modal-section">
+          <h3 class="modal-subheading">Archive and sources</h3>
+          <p class="modal-note">
+            Audience DAT recording by Ivan, archived in 16-bit/44.1kHz FLAC and VBR MP3. Brief DAT dropouts occur during <em>Gloria's Eyes</em> and <em>Cover Me</em>, and <em>Bobby Jean</em> fades slightly near the close.
+          </p>
+          <div id="modal-archive-links" class="modal-archive-links"></div>
+          <p id="modal-photo-credit" class="modal-photo-credit">
+            Cover photograph: <a href="https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_at_the_New_Haven_Coliseum_(7238976872).jpg" target="_blank" rel="noopener noreferrer">Bruce Springsteen at the New Haven Coliseum (7238976872)</a> by Carl Lender, <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>, via Wikimedia Commons.
+          </p>
+        </section>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
